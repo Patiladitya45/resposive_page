@@ -1,0 +1,77 @@
+.a{
+    height:700px;
+    width: 300px;
+    font-size: medium;
+    margin: 10px ;
+    padding: 30px;
+    border: 2px solid  black;
+     border-radius: 50px;
+     align-items: center;
+     display: inline-block;
+     box-shadow: 8px 10px 12px   rgb(216, 16, 116);
+     justify-content: space-evenly;
+    align-self: baseline;
+
+    
+   
+     
+    
+
+   
+     
+}
+
+.g{
+    width: 100%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style:italic;
+    font-weight: 100px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-self: baseline;
+
+}
+h1{
+    height: 50px;
+    width: 300px;
+    border: 2px solid  black;
+    background-color: rgb(255, 26, 152);
+    color: rgb(34, 167, 167);
+    align-items: center;
+    animation:myAme 10s ease-in 0s infinite normal;
+
+}
+
+@keyframes myAme{
+    from {
+    translate: 150vw 0;
+    scale: 200% 1;
+  }
+
+  to {
+    translate: 0 0;
+    scale: 100% 1;
+    border-radius: 40px;
+
+  }
+
+}
+
+.a:hover{
+     background-color: rgb(175, 28, 126);
+     color: rgb(245, 243, 247);
+     box-shadow: 8px 10px 12px   rgb(219, 26, 26);
+     transition: 2s;
+     transform: rotateY(360deg);
+     transition: 2s;
+       
+}
+
+
+.img{
+    height: 10%;
+    width: 50%;
+    border-radius: 5px 5px 0 0;
+    
+
+}
